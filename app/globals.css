@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #fcf8fe;
+    --foreground: #19191e;
+    --on-background: #19191e;
+    --surface: #fcf8fe;
+    --on-surface: #19191e;
+    --surface-variant: #e1e2e8;
+    --on-surface-variant: #44474e;
+    --outline: #74777f;
+  }
+
+  .dark {
+    --background: #0e0e12;
+    --foreground: #f3eff6;
+    --on-background: #f3eff6;
+    --surface: #0e0e12;
+    --on-surface: #f3eff6;
+    --surface-variant: #25252b;
+    --on-surface-variant: #acaab0;
+    --outline: #76757a;
+  }
+}
+
+@layer base {
+  * {
+    border-color: rgba(118, 117, 122, 0.2);
+  }
+  body {
+    @apply bg-background text-foreground font-body selection:bg-primary/30;
+  }
+}
+
+.font-headline {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-label {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.glass-card {
+  @apply bg-surface-container-highest/40 backdrop-blur-xl border border-white/10;
+}
+
+.node-glow {
+  box-shadow: 0 0 30px rgba(161, 250, 255, 0.15);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.glass-panel {
+  @apply bg-surface-container-highest/40 backdrop-blur-xl border border-white/10;
+}
